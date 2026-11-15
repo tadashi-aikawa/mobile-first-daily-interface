@@ -1,10 +1,9 @@
 # Mobile First Daily Interface (MFDI)
 
 > [!IMPORTANT]
-> 現在、作者はObsidianをほとんど使用していません。
+> 本プラグインはアーカイブします。
 >
-> - メンテナンスは、報告された脆弱性への対応に限ります。
-> - 機能追加や、脆弱性以外のバグ修正は行いません。
+> 今後の開発・メンテナンスは行いません。
 >
 > 代替プラグインとして、[Wrot](https://github.com/villyoshioka/Wrot)をおすすめします。
 
