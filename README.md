@@ -5,6 +5,8 @@
 >
 > - メンテナンスは、報告された脆弱性への対応に限ります。
 > - 機能追加や、脆弱性以外のバグ修正は行いません。
+>
+> 代替プラグインとして、[Wrot](https://github.com/villyoshioka/Wrot)をおすすめします。
 
 [![release](https://img.shields.io/github/release/tadashi-aikawa/mobile-first-daily-interface.svg)](https://github.com/tadashi-aikawa/mobile-first-daily-interface/releases/latest)
 ![downloads](https://img.shields.io/github/downloads/tadashi-aikawa/mobile-first-daily-interface/total)
